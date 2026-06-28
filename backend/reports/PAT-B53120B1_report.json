@@ -1,0 +1,99 @@
+{
+  "patient_id": "PAT-B53120B1",
+  "session_id": "737704f5-f7f3-4af2-b026-aad40281bd20",
+  "visit_timestamp": "2026-05-15T04:48:44.930060",
+  "chief_complaint": "I am suffering from persistent acne scars on the face, primarily on both  cheeks and the forehead, present for approximately 2 years",
+  "opqrst": {
+    "onset": "2 years",
+    "provocation": "sun exposure",
+    "quality": "deep pits and uneven texture",
+    "region": "cheeks and forehead",
+    "severity": "6 or 7",
+    "timing": "persistent",
+    "medications": [
+      "Tretinoin cream",
+      "Tranexamic Acid serum",
+      "high SPF sunscreen",
+      "Lisinopril"
+    ],
+    "prior_conditions": [
+      "acne vulgaris",
+      "post-inflammatory scarring"
+    ]
+  },
+  "current_medications": [
+    "Tretinoin cream",
+    "oral doxycycline"
+  ],
+  "prior_conditions": [
+    "acne vulgaris",
+    "post-inflammatory scarring"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [
+      "Tretinoin cream",
+      "oral doxycycline"
+    ],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [
+      "Acne vulgaris and post-inflammatory scarring"
+    ],
+    "snomed_concepts": [
+      "110188003",
+      "10065003",
+      "110184001"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "low",
+    "flags": [],
+    "reasoning": "Patient's history and symptoms suggest a low risk of serious conditions.",
+    "nice_guideline_refs": [],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "737704f5-f7f3-4af2-b026-aad40281bd20_32311289-f0b8-4009-a297-74b9003caf73_DERMATOLOGY OUTPATIENT CONSULTATION REPORT.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "topical retinoids",
+        "oral doxycycline"
+      ],
+      "diagnoses": [
+        "acne vulgaris",
+        "post-inflammatory scarring"
+      ],
+      "dosages": [
+        "approximately 2 years ago",
+        "consistent use"
+      ],
+      "dates": [
+        "14-March-2002",
+        "10-May-2026"
+      ],
+      "raw_text": "======================================================================\n========== \n        DERMATOLOGY OUTPATIENT CONSULTATION REPORT \n        City Skin & Dermatology Clinic \n        12, MG Road, Hyderabad - 500001  |  Tel: +91-40-2345-6789 \n======================================================================\n========== \n \nPATIENT INFORMATION \n------------------- \nName            : Chinnu Reddy \nAge             : 24 years \nGender          : Female \nDate of Birth   : 14-March-2002 \nPatient ID      : OPD-2025-04821 \nReferred By     : Self-referral \nDate of Visit   : 10-May-2026 \nConsulting Dr.  : Dr. Priya Nair, MBBS, MD (Dermatology) \n \n======================================================================\n========== \nCHIEF COMPLAINT \n======================================================================\n========== \n \nPatient presents with persistent acne scars on the face, primarily on both \ncheeks and the forehead, present for approximately 2 years. She reports \nsignificant psychological distress and reduced self-confidence due to the \n\nvisible scarring. \n \n======================================================================\n========== \nHISTORY OF PRESENT ILLNESS \n======================================================================\n========== \n \nMs. Chinnu Reddy is a 24-year-old female who reports a 5-year history of \nmoderate-to-severe acne vulgaris, which was most severe during ages 18-22. \nShe received treatment for active acne (topical retinoids and oral \ndoxycycline) approximately 2 years ago, which resolved the active breakouts. \nHowever, she is now left with significant post-inflammatory scarring across \nboth cheeks and the lower forehead. \n \n- Onset of scarring      : ~2 years ago (following resolution of active acne) \n- Location               : Bilateral cheeks (R > L), lower forehead, chin area \n- Type of scarring       : Predominantly atrophic (rolling and boxcar); some \n                           post-inflammatory hyperpigmentation (PIH) \n- Aggrav",
+      "extraction_method": "pymupdf",
+      "confidence": 0.8
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a 2-year history of persistent acne scars on the face, primarily affecting the cheeks and forehead. The patient describes the quality of the scars as deep pits and uneven texture, with a severity rating of 6 or 7 out of 10. The onset of the scars is reported to have occurred approximately 2 years ago, with no clear provoking factors identified except for sun exposure, which seems to exacerbate the condition. The patient reports that the scars are persistent and do not appear to fluctuate in severity over time. The patient's history of present illness is significant for acne vulgaris and post-inflammatory scarring, as documented in a prior dermatology consultation report. The patient has been using Tretinoin cream, Tranexamic Acid serum, and high SPF sunscreen as part of their skincare regimen, in addition to taking Lisinopril for an unspecified indication. The patient was also noted to be taking oral doxycycline, although the indication for this medication is not clear. The patient's symptoms have been persistent and have not shown significant improvement with their current treatment regimen, prompting them to seek further evaluation and management.",
+    "objective": "Detailed objective findings include: \n    * Onset: 2 years ago\n    * Provocation: sun exposure\n    * Quality: deep pits and uneven texture\n    * Region: cheeks and forehead\n    * Severity: 6 or 7 out of 10\n    * Timing: persistent\n    * Medications: \n      * Tretinoin cream\n      * Tranexamic Acid serum\n      * high SPF sunscreen\n      * Lisinopril\n      * oral doxycycline\n    * Prior conditions: \n      * acne vulgaris\n      * post-inflammatory scarring\n    * Prior visits summary: no prior visits found\n    * Risk level: low\n    * Flags: none",
+    "assessment": "The patient's symptoms are consistent with a diagnosis of post-inflammatory hyperpigmentation and scarring secondary to acne vulgaris. The patient's history of acne and post-inflammatory scarring, combined with their current symptoms, suggests a chronic condition that has not responded adequately to their current treatment regimen. The patient's use of Tretinoin cream and oral doxycycline suggests that they have been treated for acne in the past, although the current severity of their symptoms suggests that their condition may not be well-controlled. The patient's risk level is assessed as low, although the presence of post-inflammatory scarring and hyperpigmentation suggests that the patient may be at risk for further skin damage and scarring if their condition is not adequately managed. Differential diagnoses to consider include other forms of scarring and hyperpigmentation, such as melasma or pityriasis alba, although the patient's history and symptoms suggest that post-inflammatory hyperpigmentation and scarring secondary to acne vulgaris is the most likely diagnosis.",
+    "plan": "The patient will be referred to a dermatologist for further evaluation and management of their acne scars. The priority level for this referral is high, given the patient's symptoms and the potential for further skin damage and scarring if their condition is not adequately managed. Next diagnostic steps will include a thorough skin examination, including a review of the patient's skin care regimen and any prior treatments they have received for their acne. The patient may also undergo further testing, such as skin biopsies or imaging studies, to rule out other potential causes of their symptoms. The patient will be advised to continue using their current skincare regimen, including Tretinoin cream, Tranexamic Acid serum, and high SPF sunscreen, and to avoid sun exposure as much as possible to prevent further skin damage and scarring. The patient will also be counseled on the importance of adhering to their treatment regimen and following up with their dermatologist regularly to monitor their condition and adjust their treatment plan as needed.",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "General Practice",
+  "disagreement_flags": [],
+  "overall_risk_level": "low"
+}

@@ -1,0 +1,107 @@
+{
+  "patient_id": "PAT-91511D39",
+  "session_id": "756ceefa-bc4a-49de-96c3-fbbedba3612f",
+  "visit_timestamp": "2026-05-18T19:22:21.516096",
+  "chief_complaint": "I am suffering with persistent acne scars on the face, primarily on both  cheeks and the forehead, present for approximately 2 years",
+  "opqrst": {
+    "onset": "2 years",
+    "provocation": "sun makes dark marks look worse",
+    "quality": "deep pits and rough texture",
+    "region": "cheeks and forehead",
+    "severity": "7",
+    "timing": "constant",
+    "medications": [
+      "Tretinoin cream",
+      "Vitamin C serum"
+    ],
+    "prior_conditions": [
+      "acne vulgaris",
+      "post-inflammatory scarring"
+    ]
+  },
+  "current_medications": [
+    "Tretinoin cream",
+    "Doxycycline"
+  ],
+  "prior_conditions": [
+    "acne vulgaris",
+    "post-inflammatory scarring"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [
+      "Tretinoin cream",
+      "Doxycycline"
+    ],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [
+      "Acne vulgaris",
+      "Post-inflammatory scarring"
+    ],
+    "snomed_concepts": [
+      "110188003",
+      "10065003",
+      "110184001"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "medication_concern",
+        "description": "Patient is experiencing discomfort and peeling due to Tretinoin cream, indicating potential misuse or adverse reaction",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's history combined with symptom character warrants review.",
+    "nice_guideline_refs": [
+      "NICE CG95 — chest pain red flags"
+    ],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "756ceefa-bc4a-49de-96c3-fbbedba3612f_633e1ab8-bec6-4bbf-b97f-3cf0737a5bdf_DERMATOLOGY OUTPATIENT CONSULTATION REPORT.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "topical retinoids",
+        "oral doxycycline"
+      ],
+      "diagnoses": [
+        "acne vulgaris",
+        "post-inflammatory scarring"
+      ],
+      "dosages": [
+        "approximately 2 years ago",
+        "consistent use"
+      ],
+      "dates": [
+        "14-March-2002",
+        "10-May-2026"
+      ],
+      "raw_text": "======================================================================\n========== \n        DERMATOLOGY OUTPATIENT CONSULTATION REPORT \n        City Skin & Dermatology Clinic \n        12, MG Road, Hyderabad - 500001  |  Tel: +91-40-2345-6789 \n======================================================================\n========== \n \nPATIENT INFORMATION \n------------------- \nName            : Chinnu Reddy \nAge             : 24 years \nGender          : Female \nDate of Birth   : 14-March-2002 \nPatient ID      : OPD-2025-04821 \nReferred By     : Self-referral \nDate of Visit   : 10-May-2026 \nConsulting Dr.  : Dr. Priya Nair, MBBS, MD (Dermatology) \n \n======================================================================\n========== \nCHIEF COMPLAINT \n======================================================================\n========== \n \nPatient presents with persistent acne scars on the face, primarily on both \ncheeks and the forehead, present for approximately 2 years. She reports \nsignificant psychological distress and reduced self-confidence due to the \n\nvisible scarring. \n \n======================================================================\n========== \nHISTORY OF PRESENT ILLNESS \n======================================================================\n========== \n \nMs. Chinnu Reddy is a 24-year-old female who reports a 5-year history of \nmoderate-to-severe acne vulgaris, which was most severe during ages 18-22. \nShe received treatment for active acne (topical retinoids and oral \ndoxycycline) approximately 2 years ago, which resolved the active breakouts. \nHowever, she is now left with significant post-inflammatory scarring across \nboth cheeks and the lower forehead. \n \n- Onset of scarring      : ~2 years ago (following resolution of active acne) \n- Location               : Bilateral cheeks (R > L), lower forehead, chin area \n- Type of scarring       : Predominantly atrophic (rolling and boxcar); some \n                           post-inflammatory hyperpigmentation (PIH) \n- Aggrav",
+      "extraction_method": "pymupdf",
+      "confidence": 0.8
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a 2-year history of persistent acne scars on the face, primarily affecting the cheeks and forehead. The patient describes the quality of the scars as deep pits and rough texture, with a severity rating of 7 out of 10. The symptoms are constant, with no periods of remission. The patient notes that exposure to the sun exacerbates the condition, making the dark marks appear worse, particularly if they are outside for extended periods without sunscreen. The patient has been using Tretinoin cream and Vitamin C serum as part of their skincare regimen. The patient's history of acne vulgaris and post-inflammatory scarring is significant, with prior diagnoses and treatments, including topical retinoids and oral doxycycline. The patient reports that the Tretinoin cream has caused discomfort and peeling, suggesting potential misuse or adverse reaction. The patient's symptoms have been persistent, and they are seeking further evaluation and management to improve their condition and alleviate their concerns about their appearance.",
+    "objective": "opqrst: {'onset': '2 years', 'provocation': 'sun exposure', 'quality': 'deep pits and rough texture', 'region': 'cheeks and forehead', 'severity': '7/10', 'timing': 'constant'}; medications: ['Tretinoin cream', 'Vitamin C serum', 'Doxycycline']; prior_conditions: ['acne vulgaris', 'post-inflammatory scarring']; risk_flags: [{'flag_type': 'medication_concern', 'description': 'Patient is experiencing discomfort and peeling due to Tretinoin cream, indicating potential misuse or adverse reaction', 'severity': 'warning', 'source': 'groq_8b'}]",
+    "assessment": "The patient's presentation is consistent with persistent post-inflammatory hyperpigmentation and scarring secondary to acne vulgaris. The exacerbation of symptoms with sun exposure suggests a potential role for ultraviolet radiation in the development and maintenance of the hyperpigmentation. The patient's use of Tretinoin cream and Vitamin C serum may be beneficial in reducing the appearance of fine lines and wrinkles, but the discomfort and peeling associated with the Tretinoin cream raise concerns about potential misuse or adverse reaction. The patient's history of acne vulgaris and post-inflammatory scarring supports the diagnosis, but further evaluation is needed to rule out other potential causes of the patient's symptoms, such as melasma or other dermatological conditions. The risk flags indicate a moderate risk level, with a warning for potential medication misuse or adverse reaction.",
+    "plan": "clinical_action_plan: [{'step': 1, 'action': 'Refer the patient to a dermatologist for further evaluation and management', 'priority': 'high', 'next_diagnostic_steps': [\"Biopsy or other diagnostic tests to rule out other potential causes of the patient's symptoms\", \"Assessment of the patient's skincare regimen and potential adjustments to minimize irritation and maximize efficacy\"]}, {'step': 2, 'action': \"Recommend adjustments to the patient's skincare regimen, including the use of sunscreen with a Sun Protection Factor (SPF) of at least 30 and a gentle cleanser\", 'priority': 'medium', 'next_diagnostic_steps': [\"Follow-up appointment with the dermatologist to assess the patient's response to the adjusted skincare regimen\"]}, {'step': 3, 'action': \"Consider alternative treatments, such as chemical peels or microdermabrasion, to address the patient's concerns about the appearance of their skin\", 'priority': 'low', 'next_diagnostic_steps': [\"Follow-up appointment with the dermatologist to assess the patient's response to the alternative treatments\"]}]",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "Dermatology",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}

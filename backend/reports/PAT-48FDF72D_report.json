@@ -1,0 +1,100 @@
+{
+  "patient_id": "PAT-48FDF72D",
+  "session_id": "3343be32-270c-45a9-a39b-e6a0af241fad",
+  "visit_timestamp": "2026-05-13T06:46:34.136155",
+  "chief_complaint": "two weeks ago",
+  "opqrst": {
+    "onset": "two weeks ago",
+    "provocation": "standing on it for too long",
+    "quality": "dull, deep ache",
+    "region": "right knee",
+    "severity": "4 out of 10",
+    "timing": "intermittent",
+    "medications": [
+      "Lisinopril",
+      "Ibuprofen"
+    ],
+    "prior_conditions": [
+      "Mild medial meniscus tear, right knee",
+      "Early medial compartment osteoarthritis"
+    ]
+  },
+  "current_medications": [
+    "Ibuprofen"
+  ],
+  "prior_conditions": [
+    "Mild medial meniscus tear, right knee",
+    "Early medial compartment osteoarthritis"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [
+      "Ibuprofen"
+    ],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [
+      "Mild medial meniscus tear and early medial compartment osteoarthritis in right knee"
+    ],
+    "snomed_concepts": [
+      "73595000"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "atypical_presentation",
+        "description": "Patient's symptoms and history suggest a higher risk than chief complaint implies",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's history combined with symptom character warrants review.",
+    "nice_guideline_refs": [],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "3343be32-270c-45a9-a39b-e6a0af241fad_c637bb05-514f-43a5-b37b-8f926e0f93de_kneepain.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "Lisinopril",
+        "Ibuprofen"
+      ],
+      "diagnoses": [
+        "Mild medial meniscus tear, right knee",
+        "Early medial compartment osteoarthritis"
+      ],
+      "dosages": [
+        "10mg daily",
+        "400mg PRN"
+      ],
+      "dates": [
+        "2021",
+        "01 May 2026"
+      ],
+      "raw_text": "DEPARTMENT OF ORTHOPEDICS \nCity General Hospital \n \nDate: 01 May 2026 \nPatient: John Doe \nDOB: 12 June 1980 \n \nREASON FOR EXAM: \nEvaluation of right knee pain following a running injury 2 weeks ago. \n \nFINDINGS: \nMRI of the right knee demonstrates a mild, non-displaced tear of the posterior horn of \nthe medial meniscus. There is evidence of early, mild osteoarthritis in the medial \ncompartment with minimal joint space narrowing. No ligamentous tear identified (ACL, \nPCL, MCL, and LCL are intact). \n \nRELEVANT MEDICAL HISTORY: \n- Hypertension (diagnosed 2021, currently well-controlled) \n- No known drug allergies. \n \nCURRENT MEDICATIONS: \n- Lisinopril 10mg daily (for Hypertension) \n- Ibuprofen 400mg PRN for pain \n \nIMPRESSION: \n1. Mild medial meniscus tear, right knee. \n2. Early medial compartment osteoarthritis. \n \nPLAN: \n\nRecommend conservative management at this time. Patient advised to avoid high-\nimpact activities such as running. Continue Ibuprofen for pain management. Referral to \nphysical therapy for knee strengthening protocols. Follow up in 6 weeks. \n \nSigned, \nDr. Robert Chen, MD \nOrthopedic Surgeon",
+      "extraction_method": "pymupdf",
+      "confidence": 1.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a two-week history of right knee pain, characterized as a dull, deep ache with an intensity of 4 out of 10. The pain is intermittent and is exacerbated by standing on the affected knee for prolonged periods. The patient's symptoms are related to a pre-existing diagnosis of a mild medial meniscus tear and early medial compartment osteoarthritis in the right knee, as confirmed by a previous MRI report. The patient has been taking Lisinopril and Ibuprofen, with the latter potentially providing some relief for the knee pain. The patient's willingness to share this information and their positive response to the initial inquiry suggest a high level of engagement and motivation to address their symptoms. The patient's history of present illness is notable for the gradual onset of pain, which has been persistent over the past two weeks, and the absence of any recent traumatic events or significant changes in activity level. The patient's description of the pain as a dull, deep ache is consistent with the expected symptomatology of osteoarthritis and meniscus tears, and the exacerbation of pain with standing is consistent with a mechanical or degenerative etiology.",
+    "objective": "Detailed objective findings include: \n    * Onset of symptoms: two weeks ago\n    * Provocation: standing on the affected knee for too long\n    * Quality of pain: dull, deep ache\n    * Region of pain: right knee\n    * Severity of pain: 4 out of 10\n    * Timing of pain: intermittent\n    * Medications: Lisinopril and Ibuprofen\n    * Prior conditions: mild medial meniscus tear and early medial compartment osteoarthritis in the right knee\n    * Active medications: Ibuprofen\n    * Risk level: moderate\n    * Flags: atypical presentation, warning severity, source: groq_8b",
+    "assessment": "The patient's symptoms are consistent with a degenerative or mechanical etiology, likely related to the pre-existing diagnosis of osteoarthritis and meniscus tear. However, the atypical presentation flag suggests that the patient's symptoms and history may warrant a more thorough evaluation to rule out other potential causes of pain. The patient's age and medical history are not provided, but the presence of osteoarthritis and meniscus tear suggests a potential for underlying degenerative changes. The patient's use of Ibuprofen may be providing some relief, but the lack of significant improvement suggests that further evaluation and management may be necessary. Differential diagnoses to consider include: osteoarthritis, meniscus tear, ligament sprain, tendonitis, and bursitis. The patient's symptoms and history do not suggest a significant inflammatory or infectious component, but these possibilities cannot be entirely ruled out without further evaluation.",
+    "plan": "The patient should be referred to an orthopedic specialist for further evaluation and management. Priority level: high. Next diagnostic steps: \n    1. Obtain a thorough medical history, including any recent changes in activity level or traumatic events.\n    2. Perform a comprehensive physical examination, including range of motion, strength, and stability testing.\n    3. Review any available imaging studies, including the previous MRI report.\n    4. Consider ordering additional imaging studies, such as X-rays or a CT scan, to evaluate for any underlying degenerative changes or other potential causes of pain.\n    5. Develop a treatment plan, which may include physical therapy, bracing, or pharmacologic management, depending on the patient's specific needs and diagnosis. \n    The patient should be advised to continue using Ibuprofen as directed and to follow up with the orthopedic specialist in 1-2 weeks to review the results of any diagnostic tests and to discuss the treatment plan.",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "General Practice",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}

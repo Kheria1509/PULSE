@@ -1,0 +1,44 @@
+# PULSE — Backend dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Web framework ─────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart          # required for file uploads (UploadFile/Form)
+aiofiles                  # async file I/O
+pydantic
+
+# ── Configuration ─────────────────────────────────────────────
+python-dotenv
+
+# ── Database (async ORM) ──────────────────────────────────────
+SQLAlchemy
+aiosqlite                 # SQLite async driver (dev)
+# psycopg[binary]         # uncomment for PostgreSQL (prod)
+
+# ── Auth ──────────────────────────────────────────────────────
+bcrypt
+PyJWT
+
+# ── AI / LLM ──────────────────────────────────────────────────
+groq                      # Groq client (Llama 3.3 / Vision / Whisper)
+
+# ── RAG / vector store ────────────────────────────────────────
+chromadb
+sentence-transformers     # BAAI/bge-small-en-v1.5 embeddings
+
+# ── Document extraction ───────────────────────────────────────
+PyMuPDF                   # imported as `fitz` — PDF parsing
+Pillow                    # image handling
+
+# ── Safety rules ──────────────────────────────────────────────
+PyYAML                    # red_flags.yaml rule engine
+
+# ── External HTTP (OpenFDA / RxNorm) ──────────────────────────
+httpx
+requests                  # used by the standalone test scripts
+
+# ── Optional: medical NER (install the model separately) ──────
+# spacy
+# scispacy
+# en_ner_bc5cdr_md  (see README install command)

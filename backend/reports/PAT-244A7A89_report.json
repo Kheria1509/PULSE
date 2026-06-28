@@ -1,0 +1,103 @@
+{
+  "patient_id": "PAT-244A7A89",
+  "session_id": "2fd98ed0-adba-42fd-81da-dc017995879e",
+  "visit_timestamp": "2026-05-19T07:29:04.677825",
+  "chief_complaint": "I have been experiencing some sharp, catching pain in your right knee for the past few weeks",
+  "opqrst": {
+    "onset": "3 weeks ago",
+    "provocation": "walking up stairs, bending down",
+    "quality": "sharp, catching, deep aching",
+    "region": "inner side of right knee",
+    "severity": "3-8/10",
+    "timing": "constant, but sharp pain triggered by activity",
+    "medications": [
+      "Lisinopril",
+      "Ibuprofen"
+    ],
+    "prior_conditions": [
+      "mild medial meniscus tear",
+      "early medial compartment osteoarthritis"
+    ]
+  },
+  "current_medications": [
+    "Lisinopril",
+    "Ibuprofen"
+  ],
+  "prior_conditions": [
+    "mild medial meniscus tear",
+    "early medial compartment osteoarthritis"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [
+      "Mild medial meniscus tear and early medial compartment osteoarthritis in right knee"
+    ],
+    "snomed_concepts": [
+      "239676009",
+      "236789009",
+      "73211009"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "medication_concern",
+        "description": "Patient is taking a high dose of Ibuprofen (400mg) three times a day, which may indicate a medication concern.",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's history of a mild medial meniscus tear and early medial compartment osteoarthritis, combined with symptom character and medication use, warrants review.",
+    "nice_guideline_refs": [
+      "NICE CG95 — chest pain red flags"
+    ],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "2fd98ed0-adba-42fd-81da-dc017995879e_787183f4-d90c-4250-bf7e-7a4bdfacaf74_kneepain.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "Lisinopril",
+        "Ibuprofen"
+      ],
+      "diagnoses": [
+        "Mild medial meniscus tear, right knee",
+        "Early medial compartment osteoarthritis"
+      ],
+      "dosages": [
+        "10mg daily",
+        "400mg PRN"
+      ],
+      "dates": [
+        "12 June 1980",
+        "01 May 2026"
+      ],
+      "raw_text": "DEPARTMENT OF ORTHOPEDICS \nCity General Hospital \n \nDate: 01 May 2026 \nPatient: John Doe \nDOB: 12 June 1980 \n \nREASON FOR EXAM: \nEvaluation of right knee pain following a running injury 2 weeks ago. \n \nFINDINGS: \nMRI of the right knee demonstrates a mild, non-displaced tear of the posterior horn of \nthe medial meniscus. There is evidence of early, mild osteoarthritis in the medial \ncompartment with minimal joint space narrowing. No ligamentous tear identified (ACL, \nPCL, MCL, and LCL are intact). \n \nRELEVANT MEDICAL HISTORY: \n- Hypertension (diagnosed 2021, currently well-controlled) \n- No known drug allergies. \n \nCURRENT MEDICATIONS: \n- Lisinopril 10mg daily (for Hypertension) \n- Ibuprofen 400mg PRN for pain \n \nIMPRESSION: \n1. Mild medial meniscus tear, right knee. \n2. Early medial compartment osteoarthritis. \n \nPLAN: \n\nRecommend conservative management at this time. Patient advised to avoid high-\nimpact activities such as running. Continue Ibuprofen for pain management. Referral to \nphysical therapy for knee strengthening protocols. Follow up in 6 weeks. \n \nSigned, \nDr. Robert Chen, MD \nOrthopedic Surgeon",
+      "extraction_method": "pymupdf",
+      "confidence": 1.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a three-week history of sharp, catching pain in the inner side of the right knee, which began somewhat gradually. The pain is described as sharp and deep aching, with a severity rating of 3-8 out of 10. The patient reports that the pain is constant, but the sharp, catching sensation is triggered by specific activities such as walking up stairs and bending down. The patient has a history of mild medial meniscus tear and early medial compartment osteoarthritis in the right knee, which may be contributing to the current symptoms. The patient is currently taking Lisinopril and Ibuprofen, with the latter being taken at a dose of 400mg three times a day, which may indicate a medication concern. The patient's symptoms have been persistent, and they are seeking further evaluation and management to alleviate their discomfort and improve their functional ability.",
+    "objective": "opqrst: {'onset': '3 weeks ago', 'provocation': 'walking up stairs, bending down', 'quality': 'sharp, catching, deep aching', 'region': 'inner side of right knee', 'severity': '3-8/10', 'timing': 'constant, but sharp pain triggered by activity'}; medications: ['Lisinopril', 'Ibuprofen']; prior_conditions: ['mild medial meniscus tear', 'early medial compartment osteoarthritis']; risk_flags: [{'flag_type': 'medication_concern', 'description': 'Patient is taking a high dose of Ibuprofen (400mg) three times a day, which may indicate a medication concern.', 'severity': 'warning', 'source': 'groq_8b'}]",
+    "assessment": "The patient's symptoms are consistent with a possible exacerbation of their underlying medial meniscus tear and early medial compartment osteoarthritis. The sharp, catching pain triggered by specific activities such as walking up stairs and bending down suggests a mechanical component to the patient's symptoms. The patient's use of Ibuprofen at a high dose may indicate a medication concern, and alternative management strategies should be considered. The differential diagnosis includes medial meniscus tear, medial compartment osteoarthritis, and possible ligamentous or tendinous injuries. Further evaluation with imaging studies such as an MRI may be necessary to confirm the diagnosis and guide management.",
+    "plan": "clinical_action_plan: ['Order an MRI of the right knee to evaluate for any structural abnormalities, including meniscus tears and ligamentous injuries.', \"Consider alternative management strategies for the patient's pain, including physical therapy and bracing.\", \"Review the patient's medication list and consider alternative options for pain management, such as acetaminophen or topical NSAIDs.\", 'Refer the patient to an orthopedic specialist for further evaluation and management.', \"Schedule a follow-up appointment in 2-3 weeks to reassess the patient's symptoms and adjust the management plan as needed.\"]; specialty_routing: Orthopedic surgery; priority_level: Urgent; next_diagnostic_steps: MRI of the right knee",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "Orthopedics",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}

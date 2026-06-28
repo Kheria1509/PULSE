@@ -1,0 +1,108 @@
+{
+  "patient_id": "PAT-AA1A5F1D",
+  "session_id": "fb0e8ff0-4b2b-4baf-b837-1cee517b95d5",
+  "visit_timestamp": "2026-05-26T06:00:23.683669",
+  "chief_complaint": "Hi, I have been having severe nasal congestion, heavy pressure in my cheeks, and left-sided ear pain for about 3 months.",
+  "opqrst": {
+    "onset": "3 months",
+    "provocation": "swallowing",
+    "quality": "heavy, dull throbbing ache and sharp, stabbing sensation",
+    "region": "cheeks, forehead, and left ear",
+    "severity": "6/10 and 5/10",
+    "timing": "constant",
+    "medications": [
+      "Augmentin 625mg",
+      "Fluticasone nasal spray 50mcg",
+      "Levocetirizine 5mg"
+    ],
+    "prior_conditions": [
+      "environmental allergies",
+      "Deviated Nasal Septum",
+      "chronic bilateral maxillary sinusitis",
+      "Mild Eustachian Tube Dysfunction - Left Ear"
+    ]
+  },
+  "current_medications": [
+    "Augmentin 625mg",
+    "Fluticasone nasal spray 50mcg",
+    "Levocetirizine 5mg"
+  ],
+  "prior_conditions": [
+    "environmental allergies",
+    "Deviated Nasal Septum",
+    "chronic bilateral maxillary sinusitis",
+    "Mild Eustachian Tube Dysfunction - Left Ear"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [],
+    "snomed_concepts": [
+      "68235000"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "atypical_presentation",
+        "description": "Patient's symptoms may be indicative of a more serious condition such as sinusitis or a dental issue",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's history of stress and gradual onset of symptoms warrants review.",
+    "nice_guideline_refs": [
+      "NICE CG95 — chest pain red flags"
+    ],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "fb0e8ff0-4b2b-4baf-b837-1cee517b95d5_ae07e2ca-b23c-4169-98e7-f8fc18a0891d_Mahesh_ENT.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "Amoxicillin-Clavulanate (Augmentin) 625mg",
+        "Fluticasone Propionate Nasal Spray 50mcg",
+        "Levocetirizine 5mg"
+      ],
+      "diagnoses": [
+        "Chronic Bilateral Maxillary Sinusitis (ICD-10: J32.0)",
+        "Deviated Nasal Septum (DNS) to the Left (ICD-10: J34.2)",
+        "Mild Eustachian Tube Dysfunction - Left Ear (ICD-10: H69.90)"
+      ],
+      "dosages": [
+        "625mg twice daily after food",
+        "2 sprays in each nostril once daily",
+        "5mg once daily at bedtime"
+      ],
+      "dates": [
+        "14-August-1994",
+        "12-May-2026"
+      ],
+      "raw_text": "======================================================================\n========== \n                    METROPOLITAN E.N.T. & ALLERGY CLINIC \n               Plot 45, Jubilee Hills, Hyderabad - 500033 \n======================================================================\n========== \n \nPATIENT CLINICAL SUMMARY \n------------------------ \nPatient Name    : Mahesh \nDate of Birth   : 14-August-1994 \nPatient ID      : PAT-MAHESH-TEST \nDate of Visit   : 12-May-2026 \nConsulting Dr.  : Dr. Lakshmi Krishna, MS (ENT) \n \n======================================================================\n========== \nCHIEF COMPLAINT \n======================================================================\n========== \nPatient presents with chronic nasal congestion, post-nasal drip, facial pressure  \n(primarily over the maxillary sinuses), and recurrent left-sided ear pain  \nlasting for approximately 3 months.  \n \n======================================================================\n========== \nDIAGNOSES / FINDINGS \n======================================================================\n========== \n1. Chronic Bilateral Maxillary Sinusitis (ICD-10: J32.0) \n\n   - Confirmed by nasal endoscopy showing mucosal edema and purulent discharge  \n     in the middle meatus. \n2. Deviated Nasal Septum (DNS) to the Left (ICD-10: J34.2) \n   - Left-sided nasal obstruction, moderate deviation of the septum. \n3. Mild Eustachian Tube Dysfunction - Left Ear (ICD-10: H69.90) \n   - Secondary to nasal congestion and sinus inflammation. \n \n======================================================================\n========== \nACTIVE MEDICATIONS & TREATMENT PLAN \n======================================================================\n========== \nThe following medical regimen is prescribed for the management of sinus inflammation \nand secondary Eustachian tube dysfunction: \n \n1. Amoxicillin-Clavulanate (Augmentin) 625mg \n   - Dosage: 625mg twice daily after food. \n   - Duration: 10 days (to be completed fully). \n \n2. Fluticasone ",
+      "extraction_method": "pymupdf",
+      "confidence": 1.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a 3-month history of severe nasal congestion, heavy pressure in the cheeks, and left-sided ear pain. The symptoms began gradually, starting as a mild cold that never fully cleared up, and then the facial pressure and ear pain slowly built up over time. The patient describes the quality of the pain as a heavy, dull throbbing ache and sharp, stabbing sensation, primarily localized to the cheeks, forehead, and left ear. The severity of the pain is reported as 6/10 and 5/10, with the patient noting that the pain is constant. The patient has noticed that certain factors can provoke or exacerbate the symptoms, such as swallowing, cold drinks, or sitting directly under the air conditioning, which makes the pressure much worse. On the other hand, steam inhalation provides some temporary relief. The patient's symptoms have been persistent and have not shown significant improvement despite the use of over-the-counter medications and home remedies. The patient's history of environmental allergies, deviated nasal septum, chronic bilateral maxillary sinusitis, and mild Eustachian tube dysfunction - left ear, may be contributing to the current symptoms. The patient is currently taking Augmentin 625mg, Fluticasone nasal spray 50mcg, and Levocetirizine 5mg, which may be related to the symptoms or underlying conditions.",
+    "objective": "OPQRST: {'onset': '3 months', 'provocation': 'swallowing', 'quality': 'heavy, dull throbbing ache and sharp, stabbing sensation', 'region': 'cheeks, forehead, and left ear', 'severity': '6/10 and 5/10', 'timing': 'constant'}; medications: ['Augmentin 625mg', 'Fluticasone nasal spray 50mcg', 'Levocetirizine 5mg']; prior_conditions: ['environmental allergies', 'Deviated Nasal Septum', 'chronic bilateral maxillary sinusitis', 'Mild Eustachian Tube Dysfunction - Left Ear']",
+    "assessment": "The patient's symptoms are suggestive of a complex condition, possibly related to sinusitis or a dental issue, as indicated by the risk flag for atypical presentation. The patient's history of environmental allergies, deviated nasal septum, and chronic bilateral maxillary sinusitis, may be contributing to the current symptoms. The patient's symptoms of heavy pressure in the cheeks and left-sided ear pain, may be related to the Eustachian tube dysfunction. The patient's use of Augmentin 625mg, Fluticasone nasal spray 50mcg, and Levocetirizine 5mg, may be related to the symptoms or underlying conditions. A thorough differential diagnosis should include consideration of sinusitis, dental issues, and Eustachian tube dysfunction, as well as other potential causes of facial pain and nasal congestion.",
+    "plan": "specialty_routing: ENT or Allergy specialist; priority_level: High; next_diagnostic_steps: ['CT scan of the sinuses', 'Nasal endoscopy', 'Hearing test', 'Dental evaluation']",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "ENT",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}

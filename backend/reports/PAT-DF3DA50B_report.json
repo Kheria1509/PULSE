@@ -1,0 +1,93 @@
+{
+  "patient_id": "PAT-DF3DA50B",
+  "session_id": "db5a015a-4126-4f18-93a8-ea44e1846585",
+  "visit_timestamp": "2026-05-14T19:32:15.463172",
+  "chief_complaint": "I'm having a lot of pain in my right knee. It started about two weeks ago.",
+  "opqrst": {
+    "onset": "2 weeks ago",
+    "provocation": "stepping or pivoting",
+    "quality": "sharp, catching, ache",
+    "region": "inner side of the knee",
+    "severity": "8-9 for sharp pain, 3-4 for background ache",
+    "timing": "constant low-level ache, intermittent sharp catching pain",
+    "medications": [
+      "Lisinopril",
+      "Ibuprofen"
+    ],
+    "prior_conditions": [
+      "high blood pressure",
+      "mild medial meniscus tear",
+      "early medial compartment osteoarthritis"
+    ]
+  },
+  "current_medications": [
+    "Lisinopril",
+    "Ibuprofen"
+  ],
+  "prior_conditions": [
+    "high blood pressure",
+    "mild medial meniscus tear",
+    "early medial compartment osteoarthritis"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [],
+    "snomed_concepts": [
+      "1003721002",
+      "112581000119104"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "low",
+    "flags": [],
+    "reasoning": "Risk lens failed — manual review recommended.",
+    "nice_guideline_refs": [],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "db5a015a-4126-4f18-93a8-ea44e1846585_bbf16925-4d4c-4852-a704-2e6c2f24e86f_kneepain.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "Lisinopril",
+        "Ibuprofen"
+      ],
+      "diagnoses": [
+        "Mild medial meniscus tear, right knee",
+        "Early medial compartment osteoarthritis"
+      ],
+      "dosages": [
+        "10mg daily",
+        "400mg PRN"
+      ],
+      "dates": [
+        "2021",
+        "01 May 2026"
+      ],
+      "raw_text": "DEPARTMENT OF ORTHOPEDICS \nCity General Hospital \n \nDate: 01 May 2026 \nPatient: John Doe \nDOB: 12 June 1980 \n \nREASON FOR EXAM: \nEvaluation of right knee pain following a running injury 2 weeks ago. \n \nFINDINGS: \nMRI of the right knee demonstrates a mild, non-displaced tear of the posterior horn of \nthe medial meniscus. There is evidence of early, mild osteoarthritis in the medial \ncompartment with minimal joint space narrowing. No ligamentous tear identified (ACL, \nPCL, MCL, and LCL are intact). \n \nRELEVANT MEDICAL HISTORY: \n- Hypertension (diagnosed 2021, currently well-controlled) \n- No known drug allergies. \n \nCURRENT MEDICATIONS: \n- Lisinopril 10mg daily (for Hypertension) \n- Ibuprofen 400mg PRN for pain \n \nIMPRESSION: \n1. Mild medial meniscus tear, right knee. \n2. Early medial compartment osteoarthritis. \n \nPLAN: \n\nRecommend conservative management at this time. Patient advised to avoid high-\nimpact activities such as running. Continue Ibuprofen for pain management. Referral to \nphysical therapy for knee strengthening protocols. Follow up in 6 weeks. \n \nSigned, \nDr. Robert Chen, MD \nOrthopedic Surgeon",
+      "extraction_method": "pymupdf",
+      "confidence": 1.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a two-week history of right knee pain, characterized by a sharp, catching, and aching sensation, primarily located on the inner side of the knee. The onset of this pain was approximately two weeks ago, with the patient reporting that the sharp pain is provoked by activities such as stepping or pivoting. The quality of the pain is described as sharp and catching, with an accompanying background ache. The patient rates the severity of the sharp pain as 8-9 out of 10, while the background ache is rated as 3-4 out of 10. The timing of the pain is constant, with a low-level ache present at all times, and intermittent sharp, catching pain. The patient's prior conditions, including high blood pressure, a mild medial meniscus tear, and early medial compartment osteoarthritis, are noted. The patient is currently taking Lisinopril for high blood pressure and Ibuprofen for pain management. The patient reports that the dull ache feels similar to the usual arthritis pain, but the sharp 'catching' and 'locking' sensation is much more intense than anything experienced before, prompting the patient to seek medical attention. The patient's symptoms have been persistent, with no prior visits found in the medical history.",
+    "objective": "Detailed objective findings include: \n    * Onset: 2 weeks ago\n    * Provocation: stepping or pivoting\n    * Quality: sharp, catching, ache\n    * Region: inner side of the knee\n    * Severity: 8-9 for sharp pain, 3-4 for background ache\n    * Timing: constant low-level ache, intermittent sharp catching pain\n    * Medications: \n      - Lisinopril\n      - Ibuprofen\n    * Prior conditions: \n      - High blood pressure\n      - Mild medial meniscus tear\n      - Early medial compartment osteoarthritis\n    * Prior visits summary: No prior visits found\n    * Risk level: low\n    * Flags: None",
+    "assessment": "The patient's symptoms suggest a possible exacerbation of the pre-existing mild medial meniscus tear or early medial compartment osteoarthritis, with the sharp, catching pain potentially indicating a mechanical issue, such as a meniscal tear or loose fragment. The patient's history of osteoarthritis and meniscus tear increases the likelihood of these conditions. However, the absence of prior visits and the patient's report of the sharp 'catching' and 'locking' sensation being more intense than before, warrants further evaluation to rule out other potential causes, such as a new meniscal tear, ligamentous injury, or other internal derangement of the knee. The patient's high blood pressure and use of Lisinopril are noted, but do not appear to be directly related to the patient's current knee symptoms.",
+    "plan": "A multi-step clinical action plan is recommended, including: \n    1. Specialty routing: Orthopedic consultation for further evaluation and management of the patient's knee symptoms.\n    2. Priority level: High, given the patient's report of severe sharp pain and the potential for a mechanical issue requiring prompt attention.\n    3. Next diagnostic steps: \n      - Obtain recent imaging studies (e.g., X-rays, MRI) to evaluate the extent of osteoarthritis and assess for any new meniscal tears or other internal derangements.\n      - Perform a thorough physical examination, including range of motion, strength testing, and special tests (e.g., McMurray's test) to assess for meniscal tears or ligamentous instability.\n      - Consider ordering laboratory tests (e.g., complete blood count, erythrocyte sedimentation rate) to rule out inflammatory or infectious causes of the patient's symptoms.\n    4. Treatment: \n      - Continue current pain management with Ibuprofen, with consideration for alternative or adjunctive pain management options (e.g., physical therapy, corticosteroid injection).\n      - Consider bracing or other orthotic devices to support the knee and reduce stress on the joint.\n      - Develop a plan for ongoing management of the patient's osteoarthritis and meniscus tear, including lifestyle modifications, physical therapy, and potential surgical intervention if necessary.",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "General Practice",
+  "disagreement_flags": [],
+  "overall_risk_level": "low"
+}

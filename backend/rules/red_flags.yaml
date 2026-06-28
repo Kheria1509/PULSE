@@ -1,0 +1,147 @@
+# PULSE — Red Flag Safety Rules (Layer 1)
+# Deterministic YAML rule engine — runs BEFORE every LLM call.
+# Adding a pattern here requires NO code change.
+
+default_emergency_instructions: |
+  ⚠️ PLEASE CALL EMERGENCY SERVICES (112 / 911) IMMEDIATELY.
+  Do not wait. Do not drive yourself.
+  This system cannot help with medical emergencies.
+
+red_flags:
+
+  CARDIAC:
+    severity: CRITICAL
+    min_matches: 2
+    patterns:
+      - "chest.*pain"
+      - "pain.*chest"
+      - "chest.*hurt"
+      - "hurt.*chest"
+      - "crushing.*chest"
+      - "chest.*crushing"
+      - "pressure.*chest"
+      - "chest.*pressure"
+      - "left arm.*pain"
+      - "pain.*left arm"
+      - "jaw.*pain"
+      - "pain.*jaw"
+      - "sweating"
+      - "diaphoresis"
+      - "shortness of breath"
+      - "can't breathe"
+      - "cannot breathe"
+      - "heart attack"
+    instructions: |
+      ⚠️ These symptoms can be signs of a heart attack.
+      CALL 112 or 911 RIGHT NOW. Do not wait.
+      Chew an aspirin (300mg) if available and not allergic.
+      Sit down, stay calm, unlock your front door.
+
+  STROKE:
+    severity: CRITICAL
+    min_matches: 2
+    patterns:
+      - "face.*drooping"
+      - "drooping.*face"
+      - "arm.*weakness"
+      - "weakness.*arm"
+      - "slurred speech"
+      - "can't speak"
+      - "cannot speak"
+      - "speech.*problem"
+      - "sudden.*headache"
+      - "worst headache"
+      - "thunderclap headache"
+      - "vision.*loss"
+      - "lost.*vision"
+      - "confusion.*sudden"
+      - "fast.*stroke"
+    instructions: |
+      ⚠️ These symptoms match FAST stroke warning signs.
+      CALL 112 or 911 IMMEDIATELY. Time is critical for stroke.
+      Note the time symptoms started — tell the paramedics.
+
+  SUICIDAL_IDEATION:
+    severity: CRITICAL
+    min_matches: 1
+    patterns:
+      - "want to die"
+      - "kill myself"
+      - "end my life"
+      - "don't want to live"
+      - "suicide"
+      - "no reason to live"
+      - "better off dead"
+      - "take all my pills"
+      - "overdose on purpose"
+    instructions: |
+      You are not alone. Please reach out right now.
+      📞 iCall (India): 9152987821
+      📞 Vandrevala Foundation: 1860-2662-345 (24/7)
+      📞 International: findahelpline.com
+      A trained counsellor is ready to listen.
+
+  ANAPHYLAXIS:
+    severity: CRITICAL
+    min_matches: 2
+    patterns:
+      - "throat.*swelling"
+      - "swelling.*throat"
+      - "can't swallow"
+      - "cannot swallow"
+      - "lips.*swelling"
+      - "tongue.*swelling"
+      - "hives"
+      - "allergic reaction"
+      - "epipen"
+      - "adrenaline.*injection"
+      - "difficulty breathing"
+      - "rash.*spreading"
+    instructions: |
+      ⚠️ These symptoms can be anaphylaxis — a life-threatening allergic reaction.
+      CALL 112 or 911 NOW.
+      Use EpiPen / adrenaline auto-injector if available.
+      Lie down with legs raised unless breathing is difficult.
+
+  SEVERE_RESPIRATORY:
+    severity: CRITICAL
+    min_matches: 2
+    patterns:
+      - "can't breathe"
+      - "cannot breathe"
+      - "choking"
+      - "turning blue"
+      - "lips.*blue"
+      - "blue.*lips"
+      - "gasping"
+      - "severe.*breathless"
+      - "breathless.*severe"
+      - "oxygen"
+      - "asthma attack"
+      - "inhaler.*not working"
+    instructions: |
+      ⚠️ Severe breathing difficulty is a medical emergency.
+      CALL 112 or 911 IMMEDIATELY.
+      Sit upright, stay calm, use any prescribed inhaler.
+
+  PEDIATRIC_FEVER:
+    severity: HIGH
+    min_matches: 2
+    patterns:
+      - "child.*fever"
+      - "baby.*fever"
+      - "infant.*fever"
+      - "toddler.*fever"
+      - "fever.*child"
+      - "40.*degree"
+      - "41.*degree"
+      - "42.*degree"
+      - "febrile.*seizure"
+      - "fit.*fever"
+      - "convuls"
+      - "stiff.*neck"
+      - "rash.*fever"
+    instructions: |
+      ⚠️ High fever in a child requires urgent medical assessment.
+      Please go to the nearest emergency department or call 112.
+      Do not give aspirin to children under 16.

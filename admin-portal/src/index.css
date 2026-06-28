@@ -1,0 +1,94 @@
+/* PULSE Admin Portal — Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg-base:      #090d14;
+  --bg-surface:   #0f1520;
+  --bg-card:      #141c2e;
+  --bg-hover:     #1a2440;
+  --border:       #1e2d45;
+  --border-focus: #3b82f6;
+
+  --text-primary:   #f0f4ff;
+  --text-secondary: #8094b4;
+  --text-muted:     #4a5a74;
+
+  --blue:    #3b82f6;
+  --blue-dim: #1e3a5f;
+  --green:   #22c55e;
+  --rose:    #f43f5e;
+  
+  --radius-sm: 8px;
+  --radius-md: 12px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.gap-4 { gap: 16px; }
+.gap-6 { gap: 24px; }
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+
+.input {
+  background: var(--bg-surface); border: 1px solid var(--border);
+  color: var(--text-primary); font-family: inherit;
+  font-size: 14px; padding: 12px 14px;
+  border-radius: var(--radius-sm); width: 100%;
+  outline: none; transition: border-color .15s;
+}
+.input:focus { border-color: var(--border-focus); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 6px; font-size: 14px; font-weight: 600;
+  padding: 12px 20px; border-radius: var(--radius-sm);
+  border: none; cursor: pointer; transition: all .18s;
+}
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-primary { background: var(--blue); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: #2563eb; }
+.btn-ghost { background: transparent; color: var(--text-secondary); border: 1px solid var(--border); }
+.btn-ghost:hover { background: var(--bg-hover); color: var(--text-primary); }
+
+.card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 32px;
+  width: 100%; max-width: 440px;
+}
+
+/* Dashboard specific */
+.dashboard-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.form-group {
+  margin-bottom: 20px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+}

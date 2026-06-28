@@ -1,0 +1,117 @@
+{
+  "patient_id": "PAT-B57A9CC5",
+  "session_id": "34687fd9-4cc7-4564-baf6-29330a090eb7",
+  "visit_timestamp": "2026-05-26T11:16:23.911065",
+  "chief_complaint": "Hi, I have been having severe nasal congestion, heavy pressure in my cheeks, and left-sided ear pain for about 3 months",
+  "opqrst": {
+    "onset": "3 months ago",
+    "provocation": "cold water, air conditioning",
+    "quality": "dull, throbbing ache in cheeks and forehead, sharp, stabbing sensation in left ear",
+    "region": "cheeks, forehead, left ear",
+    "severity": "6/10 for facial pressure, 5/10 for left ear pain",
+    "timing": "constant",
+    "medications": [
+      "Amoxicillin-Clavulanate 625mg",
+      "Fluticasone Propionate Nasal Spray 50mcg",
+      "Levocetirizine 5mg"
+    ],
+    "prior_conditions": [
+      "Chronic Bilateral Maxillary Sinusitis",
+      "Deviated Nasal Septum",
+      "Mild Eustachian Tube Dysfunction - Left Ear"
+    ]
+  },
+  "current_medications": [
+    "Amoxicillin-Clavulanate 625mg",
+    "Fluticasone Propionate Nasal Spray 50mcg",
+    "Levocetirizine 5mg"
+  ],
+  "prior_conditions": [
+    "Chronic Bilateral Maxillary Sinusitis",
+    "Deviated Nasal Septum",
+    "Mild Eustachian Tube Dysfunction - Left Ear"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [
+      "Sore throat symptom (2020-11-06)",
+      "Sinusitis (2011-11-19)",
+      "Sore throat symptom (2021-01-25)"
+    ],
+    "snomed_concepts": [
+      "267102003",
+      "36971009"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "atypical_presentation",
+        "description": "Patient's symptoms may be indicative of a more serious condition",
+        "severity": "warning",
+        "source": "groq_8b"
+      },
+      {
+        "flag_type": "medication_concern",
+        "description": "Patient's history and symptoms suggest a need for medication adjustment or monitoring",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's history combined with symptom character warrants review.",
+    "nice_guideline_refs": [
+      "NICE CG95 — chest pain red flags"
+    ],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "34687fd9-4cc7-4564-baf6-29330a090eb7_37aac3aa-541c-4fa0-8e28-ef6acc8b3c4d_Mahesh_ENT.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "Amoxicillin-Clavulanate (Augmentin) 625mg",
+        "Fluticasone Propionate Nasal Spray 50mcg",
+        "Levocetirizine 5mg"
+      ],
+      "diagnoses": [
+        "Chronic Bilateral Maxillary Sinusitis (ICD-10: J32.0)",
+        "Deviated Nasal Septum (DNS) to the Left (ICD-10: J34.2)",
+        "Mild Eustachian Tube Dysfunction - Left Ear (ICD-10: H69.90)"
+      ],
+      "dosages": [
+        "625mg twice daily after food",
+        "2 sprays in each nostril once daily",
+        "5mg once daily at bedtime"
+      ],
+      "dates": [
+        "14-August-1994",
+        "12-May-2026"
+      ],
+      "raw_text": "======================================================================\n========== \n                    METROPOLITAN E.N.T. & ALLERGY CLINIC \n               Plot 45, Jubilee Hills, Hyderabad - 500033 \n======================================================================\n========== \n \nPATIENT CLINICAL SUMMARY \n------------------------ \nPatient Name    : Mahesh \nDate of Birth   : 14-August-1994 \nPatient ID      : PAT-MAHESH-TEST \nDate of Visit   : 12-May-2026 \nConsulting Dr.  : Dr. Lakshmi Krishna, MS (ENT) \n \n======================================================================\n========== \nCHIEF COMPLAINT \n======================================================================\n========== \nPatient presents with chronic nasal congestion, post-nasal drip, facial pressure  \n(primarily over the maxillary sinuses), and recurrent left-sided ear pain  \nlasting for approximately 3 months.  \n \n======================================================================\n========== \nDIAGNOSES / FINDINGS \n======================================================================\n========== \n1. Chronic Bilateral Maxillary Sinusitis (ICD-10: J32.0) \n\n   - Confirmed by nasal endoscopy showing mucosal edema and purulent discharge  \n     in the middle meatus. \n2. Deviated Nasal Septum (DNS) to the Left (ICD-10: J34.2) \n   - Left-sided nasal obstruction, moderate deviation of the septum. \n3. Mild Eustachian Tube Dysfunction - Left Ear (ICD-10: H69.90) \n   - Secondary to nasal congestion and sinus inflammation. \n \n======================================================================\n========== \nACTIVE MEDICATIONS & TREATMENT PLAN \n======================================================================\n========== \nThe following medical regimen is prescribed for the management of sinus inflammation \nand secondary Eustachian tube dysfunction: \n \n1. Amoxicillin-Clavulanate (Augmentin) 625mg \n   - Dosage: 625mg twice daily after food. \n   - Duration: 10 days (to be completed fully). \n \n2. Fluticasone ",
+      "extraction_method": "pymupdf",
+      "confidence": 1.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "Patient: Hi, I have been having severe nasal congestion, heavy pressure in my cheeks, and left-sided ear pain for about 3 months\nAgent: I'm so sorry to hear that you're experiencing those uncomfortable symptoms. It sounds like it's been a challenging few months for you. You mentioned that these symptoms started about 3 months ago, which helps us understand the timeline. \n\nCan you tell me more about what makes these symptoms better or worse? For example, are there any activities, foods, or enviro",
+    "objective": "Lens outputs available in structured data.",
+    "assessment": "Synthesis error: Unterminated string starting at: line 33 column 26 (char 4319). Manual review required.",
+    "plan": "Route to general practitioner for manual triage.",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "ENT",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}

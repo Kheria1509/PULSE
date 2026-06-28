@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.pyo
+chroma_data/
+pulse.db
+*.db
+uploads/
+*.log
+.DS_Store
+node_modules/
+dist/
+.vite/
+data/
+*.zip
+*.docx
+*.pdf
+# Private text files and reports
+*report*.txt
+knee_mri_report.txt

@@ -1,0 +1,102 @@
+{
+  "patient_id": "PAT-57A137F8",
+  "session_id": "1d45740f-0e63-499d-809f-de020daa011c",
+  "visit_timestamp": "2026-05-14T09:44:49.001313",
+  "chief_complaint": "I'm having a lot of pain in my right knee. It started about two weeks ago.",
+  "opqrst": {
+    "onset": "2 weeks ago",
+    "provocation": "stepping weirdly or pivoting on the leg",
+    "quality": "dull ache and sharp, stabbing pain",
+    "region": "right knee, inside of the joint",
+    "severity": "8 or 9 out of 10",
+    "timing": "constant low-level ache with intermittent sharp pain",
+    "medications": [
+      "Lisinopril",
+      "Ibuprofen"
+    ],
+    "prior_conditions": [
+      "high blood pressure",
+      "mild medial meniscus tear",
+      "early medial compartment osteoarthritis"
+    ]
+  },
+  "current_medications": [
+    "Lisinopril",
+    "Ibuprofen"
+  ],
+  "prior_conditions": [
+    "high blood pressure",
+    "mild medial meniscus tear",
+    "early medial compartment osteoarthritis"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [
+      "Mild medial meniscus tear and early medial compartment osteoarthritis in right knee"
+    ],
+    "snomed_concepts": [
+      "1003721002",
+      "112581000119104"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "medication_concern",
+        "description": "Patient's history of stress diagnoses and potential for medication misuse",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's history combined with symptom character warrants review.",
+    "nice_guideline_refs": [],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "1d45740f-0e63-499d-809f-de020daa011c_4411df0d-a82d-4fa6-834f-dbc26615bbd2_kneepain.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "Lisinopril",
+        "Ibuprofen"
+      ],
+      "diagnoses": [
+        "Mild medial meniscus tear, right knee",
+        "Early medial compartment osteoarthritis"
+      ],
+      "dosages": [
+        "10mg daily",
+        "400mg PRN"
+      ],
+      "dates": [
+        "2021",
+        "01 May 2026"
+      ],
+      "raw_text": "DEPARTMENT OF ORTHOPEDICS \nCity General Hospital \n \nDate: 01 May 2026 \nPatient: John Doe \nDOB: 12 June 1980 \n \nREASON FOR EXAM: \nEvaluation of right knee pain following a running injury 2 weeks ago. \n \nFINDINGS: \nMRI of the right knee demonstrates a mild, non-displaced tear of the posterior horn of \nthe medial meniscus. There is evidence of early, mild osteoarthritis in the medial \ncompartment with minimal joint space narrowing. No ligamentous tear identified (ACL, \nPCL, MCL, and LCL are intact). \n \nRELEVANT MEDICAL HISTORY: \n- Hypertension (diagnosed 2021, currently well-controlled) \n- No known drug allergies. \n \nCURRENT MEDICATIONS: \n- Lisinopril 10mg daily (for Hypertension) \n- Ibuprofen 400mg PRN for pain \n \nIMPRESSION: \n1. Mild medial meniscus tear, right knee. \n2. Early medial compartment osteoarthritis. \n \nPLAN: \n\nRecommend conservative management at this time. Patient advised to avoid high-\nimpact activities such as running. Continue Ibuprofen for pain management. Referral to \nphysical therapy for knee strengthening protocols. Follow up in 6 weeks. \n \nSigned, \nDr. Robert Chen, MD \nOrthopedic Surgeon",
+      "extraction_method": "pymupdf",
+      "confidence": 1.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a two-week history of right knee pain, characterized by a dull ache and sharp, stabbing pain, primarily located on the inside of the joint. The pain is exacerbated by specific activities such as stepping weirdly or pivoting on the leg, and is also worsened by weight-bearing activities like going up and down stairs or squatting. The patient reports that the pain is constant, with a low-level ache persisting throughout the day, punctuated by episodes of sharp, stabbing pain. The patient rates the severity of the pain as 8 or 9 out of 10. The patient has tried managing the pain with ibuprofen and resting the knee, which provides some temporary relief, but the sharp pain typically returns with resumed activity. The patient's medical history is notable for high blood pressure, for which they are currently taking lisinopril, as well as a pre-existing mild medial meniscus tear and early medial compartment osteoarthritis in the right knee. The patient's symptoms and medical history suggest a complex clinical picture, with potential contributions from both acute and chronic conditions.",
+    "objective": "Detailed objective findings include: \n    * Onset of right knee pain: 2 weeks ago\n    * Provocation of pain: stepping weirdly or pivoting on the leg\n    * Quality of pain: dull ache and sharp, stabbing pain\n    * Region of pain: inside of the right knee joint\n    * Severity of pain: 8 or 9 out of 10\n    * Timing of pain: constant low-level ache with intermittent sharp pain\n    * Medications: \n      - Lisinopril for high blood pressure\n      - Ibuprofen for pain management\n    * Prior conditions: \n      - High blood pressure\n      - Mild medial meniscus tear in the right knee\n      - Early medial compartment osteoarthritis in the right knee\n    * Risk flags: \n      - Medication concern due to potential for misuse, flagged as a warning",
+    "assessment": "The patient's presentation suggests a differential diagnosis that includes exacerbation of the pre-existing medial meniscus tear or osteoarthritis, as well as potential new injuries such as a ligament sprain or cartilage damage. The constant, low-level ache with intermittent sharp pain is consistent with an internal derangement of the knee, such as a meniscus tear. The patient's history of osteoarthritis also increases the likelihood of degenerative joint disease contributing to the patient's symptoms. However, the patient's risk flags, including the potential for medication misuse, must be carefully considered in the development of a treatment plan. The patient's high blood pressure, managed with lisinopril, is also an important consideration, as it may impact the choice of medications for pain management.",
+    "plan": "The patient will be referred to an orthopedic specialist for further evaluation and management. Priority level: high. Next diagnostic steps will include imaging studies, such as an MRI, to further evaluate the extent of the patient's meniscus tear and osteoarthritis, as well as to rule out other potential causes of the patient's symptoms. The patient will also be advised to continue using ibuprofen as needed for pain management, while also being cautioned about the potential risks of medication misuse. The patient's blood pressure will be closely monitored, and the patient will be advised to follow up with their primary care physician to adjust their medication regimen as needed.",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "General Practice",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}

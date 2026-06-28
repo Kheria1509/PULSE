@@ -1,0 +1,86 @@
+{
+  "patient_id": "PAT-15EC4FF3",
+  "session_id": "a1b92af3-32df-4be8-b3d2-8fca3097f698",
+  "visit_timestamp": "2026-05-13T06:19:47.354015",
+  "chief_complaint": "two weeks ago",
+  "opqrst": {
+    "onset": "two weeks ago",
+    "provocation": "exacerbated by stairs and standing for too long",
+    "quality": "dull, deep ache",
+    "region": "right knee, localized",
+    "severity": "4 out of 10",
+    "timing": "comes and goes, mostly when standing",
+    "medications": [
+      "ibuprofen",
+      "Lisinopril"
+    ],
+    "prior_conditions": [
+      "hypertension"
+    ]
+  },
+  "current_medications": [
+    "Ibuprofen"
+  ],
+  "prior_conditions": [
+    "hypertension"
+  ],
+  "allergies": [],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [],
+    "active_medications": [
+      "Ibuprofen"
+    ],
+    "allergies": [],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [],
+    "snomed_concepts": [
+      "73595000"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "medication_concern",
+        "description": "Patient mentioned taking ibuprofen for relief, which may indicate higher dose or frequency",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's cardiac history combined with symptom character warrants priority review.",
+    "nice_guideline_refs": [
+      "NICE CG95 — chest pain red flags"
+    ],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "a1b92af3-32df-4be8-b3d2-8fca3097f698_5ca1943e-c42b-4bc5-889b-c77bd95853eb_kneepain.pdf",
+      "source_type": "pdf",
+      "medications": [],
+      "diagnoses": [],
+      "dosages": [],
+      "dates": [],
+      "raw_text": "PDF extraction error: 5 validation errors for ExtractedDocument\nmedications.0\n  Input should be a valid string [type=string_type, input_value={'name': 'Lisinopril', 'd...', 'frequency': 'daily'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type\nmedications.1\n  Input should be a valid string [type=string_type, input_value={'name': 'Ibuprofen', 'do...mg', 'frequency': 'PRN'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type\ndiagnoses.0\n  Input should be a valid string [type=string_type, input_value={'name': 'Mild medial men... knee', 'confidence': 1}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type\ndiagnoses.1\n  Input should be a valid string [type=string_type, input_value={'name': 'Early medial co...ritis', 'confidence': 1}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type\ndates\n  Input should be a valid list [type=list_type, input_value={'exam_date': '01 May 202..., 'dob': '12 June 1980'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/list_type",
+      "extraction_method": "pymupdf",
+      "confidence": 0.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "Patient: Yes\nAgent: You've started sharing your symptoms with me. To better understand what you're experiencing, can you tell me when your symptoms started?\nPatient: I'm having a lot of pain in my right knee. It started about two weeks ago.\nAgent: So, you've been experiencing pain in your right knee for about two weeks now. That can be really uncomfortable and frustrating. \n\nTo help me better understand what you're going through, can you tell me what makes the pain better or worse? For example, ",
+    "objective": "Lens outputs available in structured data.",
+    "assessment": "Synthesis error: Invalid control character at: line 3 column 54 (char 1166). Manual review required.",
+    "plan": "Route to general practitioner for manual triage.",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "General Practice",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}

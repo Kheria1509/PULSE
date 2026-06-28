@@ -1,0 +1,116 @@
+{
+  "patient_id": "PAT-D4140F3A",
+  "session_id": "7faf0ff2-35e7-4939-a762-2c66ccedc33b",
+  "visit_timestamp": "2026-05-26T09:59:12.119166",
+  "chief_complaint": "I am feeling nose congestion from 4 days",
+  "opqrst": {
+    "onset": "4 days ago",
+    "provocation": "gets worse at night",
+    "quality": "stuffy",
+    "region": "both nostrils",
+    "severity": "8",
+    "timing": "constant",
+    "medications": [
+      "Amoxicillin-Clavulanate (Augmentin) 625mg",
+      "Fluticasone Propionate Nasal Spray 50mcg",
+      "Levocetirizine 5mg"
+    ],
+    "prior_conditions": [
+      "Chronic Bilateral Maxillary Sinusitis",
+      "Deviated Nasal Septum",
+      "Mild Eustachian Tube Dysfunction"
+    ]
+  },
+  "current_medications": [
+    "Amoxicillin-Clavulanate",
+    "Fluticasone Propionate Nasal Spray"
+  ],
+  "prior_conditions": [
+    "Chronic Bilateral Maxillary Sinusitis",
+    "Deviated Nasal Septum",
+    "Perennial allergic rhinitis with seasonal variation"
+  ],
+  "allergies": [
+    "Mold (organism)"
+  ],
+  "symptom_lens": {
+    "symptoms": [],
+    "icd10_candidates": [],
+    "confidence": 0.0,
+    "method_used": "hybrid"
+  },
+  "history_lens": {
+    "prior_conditions": [
+      "Chronic Bilateral Maxillary Sinusitis",
+      "Deviated Nasal Septum",
+      "Perennial allergic rhinitis with seasonal variation"
+    ],
+    "active_medications": [
+      "Amoxicillin-Clavulanate",
+      "Fluticasone Propionate Nasal Spray"
+    ],
+    "allergies": [
+      "Mold (organism)"
+    ],
+    "prior_visits_summary": "No prior visits found.",
+    "relevant_prior_episodes": [],
+    "snomed_concepts": [
+      "232353008"
+    ]
+  },
+  "risk_lens": {
+    "risk_level": "moderate",
+    "flags": [
+      {
+        "flag_type": "medication_concern",
+        "description": "Patient's symptoms have persisted for 4 days, indicating potential issue with medication efficacy or adherence",
+        "severity": "warning",
+        "source": "groq_8b"
+      }
+    ],
+    "reasoning": "Patient's history combined with symptom character warrants review.",
+    "nice_guideline_refs": [
+      "NICE CG95 — chest pain red flags"
+    ],
+    "layer1_triggered": false,
+    "layer1_category": null
+  },
+  "documents": [
+    {
+      "source_filename": "7faf0ff2-35e7-4939-a762-2c66ccedc33b_1ab6dcbe-0e38-4543-a7c6-f8f214af0e2e_Mahesh_ENT.pdf",
+      "source_type": "pdf",
+      "medications": [
+        "Amoxicillin-Clavulanate (Augmentin) 625mg",
+        "Fluticasone Propionate Nasal Spray 50mcg",
+        "Levocetirizine 5mg"
+      ],
+      "diagnoses": [
+        "Chronic Bilateral Maxillary Sinusitis (ICD-10: J32.0)",
+        "Deviated Nasal Septum (DNS) to the Left (ICD-10: J34.2)",
+        "Mild Eustachian Tube Dysfunction - Left Ear (ICD-10: H69.90)"
+      ],
+      "dosages": [
+        "625mg twice daily after food",
+        "2 sprays in each nostril once daily",
+        "5mg once daily at bedtime"
+      ],
+      "dates": [
+        "14-August-1994",
+        "12-May-2026"
+      ],
+      "raw_text": "======================================================================\n========== \n                    METROPOLITAN E.N.T. & ALLERGY CLINIC \n               Plot 45, Jubilee Hills, Hyderabad - 500033 \n======================================================================\n========== \n \nPATIENT CLINICAL SUMMARY \n------------------------ \nPatient Name    : Mahesh \nDate of Birth   : 14-August-1994 \nPatient ID      : PAT-MAHESH-TEST \nDate of Visit   : 12-May-2026 \nConsulting Dr.  : Dr. Lakshmi Krishna, MS (ENT) \n \n======================================================================\n========== \nCHIEF COMPLAINT \n======================================================================\n========== \nPatient presents with chronic nasal congestion, post-nasal drip, facial pressure  \n(primarily over the maxillary sinuses), and recurrent left-sided ear pain  \nlasting for approximately 3 months.  \n \n======================================================================\n========== \nDIAGNOSES / FINDINGS \n======================================================================\n========== \n1. Chronic Bilateral Maxillary Sinusitis (ICD-10: J32.0) \n\n   - Confirmed by nasal endoscopy showing mucosal edema and purulent discharge  \n     in the middle meatus. \n2. Deviated Nasal Septum (DNS) to the Left (ICD-10: J34.2) \n   - Left-sided nasal obstruction, moderate deviation of the septum. \n3. Mild Eustachian Tube Dysfunction - Left Ear (ICD-10: H69.90) \n   - Secondary to nasal congestion and sinus inflammation. \n \n======================================================================\n========== \nACTIVE MEDICATIONS & TREATMENT PLAN \n======================================================================\n========== \nThe following medical regimen is prescribed for the management of sinus inflammation \nand secondary Eustachian tube dysfunction: \n \n1. Amoxicillin-Clavulanate (Augmentin) 625mg \n   - Dosage: 625mg twice daily after food. \n   - Duration: 10 days (to be completed fully). \n \n2. Fluticasone ",
+      "extraction_method": "pymupdf",
+      "confidence": 1.0
+    }
+  ],
+  "soap_note": {
+    "subjective": "The patient presents with a 4-day history of nasal congestion, characterized as a stuffy sensation in both nostrils, with a severity rating of 8 out of 10. The symptoms are constant and worsen at night, suggesting a potential exacerbation of underlying conditions during periods of recumbency. The patient's history of chronic bilateral maxillary sinusitis and deviated nasal septum is notable, as these conditions may contribute to the development of nasal congestion. Additionally, the patient has a history of perennial allergic rhinitis with seasonal variation, which may also be a contributing factor. The patient is currently taking Amoxicillin-Clavulanate 625mg, Fluticasone Propionate Nasal Spray 50mcg, and Levocetirizine 5mg, which may be influencing the symptomatology. The patient reports that the nasal congestion has been persistent for 4 days, prompting concern about potential issues with medication efficacy or adherence.",
+    "objective": "OPQRST Data: {'onset': '4 days ago', 'provocation': 'gets worse at night', 'quality': 'stuffy', 'region': 'both nostrils', 'severity': '8', 'timing': 'constant', 'medications': ['Amoxicillin-Clavulanate (Augmentin) 625mg', 'Fluticasone Propionate Nasal Spray 50mcg', 'Levocetirizine 5mg']}; Prior Conditions: ['Chronic Bilateral Maxillary Sinusitis', 'Deviated Nasal Septum', 'Perennial allergic rhinitis with seasonal variation', 'Mild Eustachian Tube Dysfunction']; Active Medications: ['Amoxicillin-Clavulanate', 'Fluticasone Propionate Nasal Spray', 'Levocetirizine']; Risk Flags: [{'flag_type': 'medication_concern', 'description': \"Patient's symptoms have persisted for 4 days, indicating potential issue with medication efficacy or adherence\", 'severity': 'warning', 'source': 'groq_8b'}]",
+    "assessment": "The patient's presentation is consistent with an exacerbation of chronic bilateral maxillary sinusitis, potentially complicated by the deviated nasal septum and perennial allergic rhinitis. The persistence of symptoms despite current medication regimen raises concerns about medication efficacy or adherence. The risk flag indicating a potential issue with medication efficacy or adherence warrants further evaluation. Differential diagnoses include acute bacterial sinusitis, allergic rhinitis, and nasal polyposis. The patient's history and symptomatology do not suggest any disagreements between lenses, but the potential issue with medication efficacy or adherence will be closely monitored.",
+    "plan": "Clinical Action Plan: [\"Schedule a follow-up appointment to reassess the patient's symptoms and medication regimen\", 'Consider ordering a sinus CT scan to evaluate the extent of sinus disease', 'Refer the patient to an otolaryngologist for further evaluation and management of the deviated nasal septum and chronic sinusitis', \"Recommend an allergy evaluation to assess for any underlying allergic conditions contributing to the patient's symptoms\", \"Adjust the patient's medication regimen as needed to optimize symptom control\"]; Priority Level: Moderate; Next Diagnostic Steps: ['Sinus CT scan', 'Allergy evaluation']",
+    "disagreement_flags": []
+  },
+  "recommended_specialty": "ENT",
+  "disagreement_flags": [],
+  "overall_risk_level": "moderate"
+}
